@@ -79,4 +79,4 @@ class CategoriaController:
         if sucesso:
             self.view.mostrar_mensagem('Categoria removida com sucesso.')
             return
-        self.view.mostrar_erro('Não foi possível remover a categoria.')
+        self.view.mostrar_erro('Não foi possível remover a categorio.')
